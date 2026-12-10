@@ -1,0 +1,29 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+*.cache
+*.log
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+
+# VS Code / Rider
+.vscode/
+.idea/
+
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# Gizli bilgiler (asla commit etme)
+.env
+*.env
+secrets.json

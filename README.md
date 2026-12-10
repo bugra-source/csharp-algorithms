@@ -52,4 +52,4 @@ Control flow and loops · 1D / 2D arrays · `Array` methods · methods, `params`
 ## Author
 
 **Hasan Buğra Kıbık** · Computer Engineering, Balıkesir University
-[LinkedIn](https://www.linkedin.com/in/hasan-bugra-kibik-ceng) · [GitHub](https://github.com/bugra-source)
+[LinkedIn](https://www.linkedin.com/in/hasan-bugra-kibik-eng) · [GitHub](https://github.com/bugra-source)
